@@ -1,0 +1,9 @@
+# Node
+node_modules
+build
+dist
+.next
+.expo
+coverage
+.env
+.env.*
